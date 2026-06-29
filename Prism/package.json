@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.2"
+  },
+  "dependencies": {
+    "@react-three/postprocessing": "^3.0.4",
+    "three": "^0.185.0"
+  }
+}
